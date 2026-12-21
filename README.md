@@ -1,5 +1,8 @@
 ### Pet Store Api Automation Project
 ## Project url:- https://petstore.swagger.io/
 Newman Report
-![Screenshot 2023-05-07 at 9 17 15 AM]("https://github.com/user-attachments/assets/43f268f7-201d-4515-b64b-feb864210fcf"/>
-)
+
+## Newman Report
+
+![Newman Report](https://github.com/user-attachments/assets/b0d8245d-2260-4941-b7c4-9a21204a207a)
+
